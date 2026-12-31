@@ -1,0 +1,108 @@
+                                                   The Jenner System             09:41 Thursday, December 31, 2026     1
+
+                                                 The DATASETS Procedure
+
+                          Data Set Name        WORK.QUERY             Observations          40
+                          Member Type          DATA                   Variables             5
+                          Engine               PARQUET                Indexes               0
+                          Created              12/31/2026 09:41:12    Observation Length    40
+                          Last Modified        12/31/2026 09:41:12    Deleted Observations  0
+                          Protection                                  Compressed            NO
+                          Data Set Type                               Sorted                NO
+                          Label
+                          Encoding             utf-8  Unicode (UTF-8)
+
+
+                                            Engine/Host Dependent Information
+
+Data Set Page Size  8192
+Max Obs per Page    203
+Filename            /tmp/work/r_7eab8f4d89664af4b2d20eab26bf2101/work/ddd16814-a44d-406b-bf7d-eca36a842ebc/query.parquet
+Release Created     1.5.150
+Host Created        LINUX
+Inode Number        2191457
+Access Permission   rw-r--r--
+File Size (bytes)   3587
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                      #    Variable                   Type    Len
+
+                                      1    gender                     Char      8
+                                      3    math_score                 Num       8
+                                      4    reading_score              Num       8
+                                      2    test_preparation_course    Char      8
+                                      5    writing_score              Num       8
+
+                                                   The Jenner System             09:41 Thursday, December 31, 2026     2
+
+Obs    LIBNAME    MEMNAME    MEMLABEL    TYPEMEM    NAME                       TYPE    LENGTH    VARNUM    LABEL
+
+ 1      WORK       QUERY                            gender                       2        8         1
+ 2      WORK       QUERY                            math_score                   1        8         3
+ 3      WORK       QUERY                            reading_score                1        8         4
+ 4      WORK       QUERY                            test_preparation_course      2        8         2
+ 5      WORK       QUERY                            writing_score                1        8         5
+
+Obs    FORMAT    FORMATL    FORMATD    INFORMAT    INFORML    INFORMD    JUST    NPOS    NOBS    ENGINE
+
+ 1                  0          0                      0          0         0      24      40     PARQUET
+ 2                  0          0                      0          0         1       0      40     PARQUET
+ 3                  0          0                      0          0         1       8      40     PARQUET
+ 4                  0          0                      0          0         0      32      40     PARQUET
+ 5                  0          0                      0          0         1      16      40     PARQUET
+
+Obs              CRDATE              MODATE    DELOBS    IDXUSAGE    MEMTYPE    IDXCOUNT    PROTECT    FLAGS    COMPRESS
+
+ 1     31DEC26:09:41:12    31DEC26:09:41:12       0        NONE       DATA          0         ---       ---        NO
+ 2     31DEC26:09:41:12    31DEC26:09:41:12       0        NONE       DATA          0         ---       ---        NO
+ 3     31DEC26:09:41:12    31DEC26:09:41:12       0        NONE       DATA          0         ---       ---        NO
+ 4     31DEC26:09:41:12    31DEC26:09:41:12       0        NONE       DATA          0         ---       ---        NO
+ 5     31DEC26:09:41:12    31DEC26:09:41:12       0        NONE       DATA          0         ---       ---        NO
+
+Obs    REUSE    SORTED    SORTEDBY    CHARSET    COLLATE    NODUPKEY    NODUPREC    ENCRYPT    POINTOBS    GENMAX
+
+ 1      NO         .          .                                NO          NO         NO         YES          0
+ 2      NO         .          .                                NO          NO         NO         YES          0
+ 3      NO         .          .                                NO          NO         NO         YES          0
+ 4      NO         .          .                                NO          NO         NO         YES          0
+ 5      NO         .          .                                NO          NO         NO         YES          0
+
+Obs    GENNUM    GENNEXT    TRANSCOD
+
+ 1        .         .         YES
+ 2        .         .         YES
+ 3        .         .         YES
+ 4        .         .         YES
+ 5        .         .         YES
+
+                                                   The Jenner System             09:41 Thursday, December 31, 2026     3
+
+                                                   The CORR Procedure
+
+                                 3  Variables:  math_score reading_score writing_score
+
+
+                                                   Simple Statistics
+
+                  Variable              N        Mean     Std Dev         Sum     Minimum     Maximum
+
+                  math_score           40    67.57500    14.85466        2703    40.00000   100.00000
+                  reading_score        40    69.75000    13.43694        2790    41.00000    97.00000
+                  writing_score        40    68.92500    14.17543        2757    38.00000    99.00000
+
+
+                                       Pearson Correlation Coefficients, N = 40
+                                              Prob > |r| under H0: Rho=0
+
+                                                math_score  reading_score  writing_score
+
+                               math_score          1.00000        0.79373        0.75627
+                                                                   <.0001         <.0001
+
+                               reading_score       0.79373        1.00000        0.94612
+                                                    <.0001                        <.0001
+
+                               writing_score       0.75627        0.94612        1.00000
+                                                    <.0001         <.0001

@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-31T09:41:31.411315Z",
+  "_captured_run_id": "r_85b4007622014249966c67212b75552a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.IMPORT has 40 observations and 5 variables.",
+    "NOTE: Table WORK.QUERY created, with 40 rows and 5 columns.",
+    "NOTE: PROCEDURE MEANS used"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

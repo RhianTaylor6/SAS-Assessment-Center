@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_math_distribution",
+  "source_file": "Student/mathDist.sas",
+  "source_blob_sha": "55476c22203801ca1ee7de2c01437f93567645a1",
+  "source_commit": "2352a2e29b8a7187df6157a6ef6a29cd55b579ef",
+  "notes": "Script copied unmodified; autoexec builds WORK.IMPORT from 40 rows sampled from Student/StudentsPerformance.csv (stands in for the PROC IMPORT in the .ctl)."
+}

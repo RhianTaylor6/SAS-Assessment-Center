@@ -1,0 +1,169 @@
+                                                   The Jenner System             09:41 Thursday, December 31, 2026     1
+
+                                                 The DATASETS Procedure
+
+                          Data Set Name        WORK.QUERY             Observations          40
+                          Member Type          DATA                   Variables             5
+                          Engine               PARQUET                Indexes               0
+                          Created              12/31/2026 09:41:18    Observation Length    40
+                          Last Modified        12/31/2026 09:41:18    Deleted Observations  0
+                          Protection                                  Compressed            NO
+                          Data Set Type                               Sorted                NO
+                          Label
+                          Encoding             utf-8  Unicode (UTF-8)
+
+
+                                            Engine/Host Dependent Information
+
+Data Set Page Size  8192
+Max Obs per Page    203
+Filename            /tmp/work/r_6f14ad63b2c949568bdb7ab9778be0e3/work/1204c156-363d-4f20-8e18-82f2db9ea911/query.parquet
+Release Created     1.5.150
+Host Created        LINUX
+Inode Number        12023302
+Access Permission   rw-r--r--
+File Size (bytes)   3587
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                      #    Variable                   Type    Len
+
+                                      1    gender                     Char      8
+                                      3    math_score                 Num       8
+                                      4    reading_score              Num       8
+                                      2    test_preparation_course    Char      8
+                                      5    writing_score              Num       8
+
+                                                   The Jenner System             09:41 Thursday, December 31, 2026     2
+
+Obs    LIBNAME    MEMNAME    MEMLABEL    TYPEMEM    NAME                       TYPE    LENGTH    VARNUM    LABEL
+
+ 1      WORK       QUERY                            gender                       2        8         1
+ 2      WORK       QUERY                            math_score                   1        8         3
+ 3      WORK       QUERY                            reading_score                1        8         4
+ 4      WORK       QUERY                            test_preparation_course      2        8         2
+ 5      WORK       QUERY                            writing_score                1        8         5
+
+Obs    FORMAT    FORMATL    FORMATD    INFORMAT    INFORML    INFORMD    JUST    NPOS    NOBS    ENGINE
+
+ 1                  0          0                      0          0         0      24      40     PARQUET
+ 2                  0          0                      0          0         1       0      40     PARQUET
+ 3                  0          0                      0          0         1       8      40     PARQUET
+ 4                  0          0                      0          0         0      32      40     PARQUET
+ 5                  0          0                      0          0         1      16      40     PARQUET
+
+Obs              CRDATE              MODATE    DELOBS    IDXUSAGE    MEMTYPE    IDXCOUNT    PROTECT    FLAGS    COMPRESS
+
+ 1     31DEC26:09:41:18    31DEC26:09:41:18       0        NONE       DATA          0         ---       ---        NO
+ 2     31DEC26:09:41:18    31DEC26:09:41:18       0        NONE       DATA          0         ---       ---        NO
+ 3     31DEC26:09:41:18    31DEC26:09:41:18       0        NONE       DATA          0         ---       ---        NO
+ 4     31DEC26:09:41:18    31DEC26:09:41:18       0        NONE       DATA          0         ---       ---        NO
+ 5     31DEC26:09:41:18    31DEC26:09:41:18       0        NONE       DATA          0         ---       ---        NO
+
+Obs    REUSE    SORTED    SORTEDBY    CHARSET    COLLATE    NODUPKEY    NODUPREC    ENCRYPT    POINTOBS    GENMAX
+
+ 1      NO         .          .                                NO          NO         NO         YES          0
+ 2      NO         .          .                                NO          NO         NO         YES          0
+ 3      NO         .          .                                NO          NO         NO         YES          0
+ 4      NO         .          .                                NO          NO         NO         YES          0
+ 5      NO         .          .                                NO          NO         NO         YES          0
+
+Obs    GENNUM    GENNEXT    TRANSCOD
+
+ 1        .         .         YES
+ 2        .         .         YES
+ 3        .         .         YES
+ 4        .         .         YES
+ 5        .         .         YES
+
+                                               Two sample t-test example         09:41 Thursday, December 31, 2026     3
+
+                                                  The TTEST Procedure
+                                                 Variable:  math_score
+
+                 gender      Method                N      Mean   Std Dev   Std Err   Minimum   Maximum
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 female                           17   65.4118   12.7723    3.0977   45.0000   87.0000
+                 male                             23   69.1739   16.3169    3.4023   40.0000     100.0
+                 Diff (1-2)  Pooled                    -3.7621   14.9274    4.7745                    
+                 Diff (1-2)  Satterthwaite             -3.7621              4.6013                    
+
+                 gender      Method             Mean     95% CL Mean       Std Dev    95% CL Std Dev  
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 female                      65.4118   58.8448   71.9787   12.7723    9.5124   19.4386
+                 male                        69.1739   62.1180   76.2299   16.3169   12.6194   23.0941
+                 Diff (1-2)  Pooled          -3.7621  -13.4276    5.9033   14.9274   12.1993   19.2381
+                 Diff (1-2)  Satterthwaite   -3.7621  -13.0782    5.5539                              
+
+                                 Method         Variances        DF   t Value  Pr > |t|
+                                 -------------  ---------  --------  --------  --------
+                                 Pooled         Equal            38     -0.79    0.4356
+                                 Satterthwaite  Unequal      37.839     -0.82    0.4187
+
+                                                 Equality of Variances              
+
+                                    Method      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    Folded F        22        16      1.63    0.3184
+
+                                               Two sample t-test example         09:41 Thursday, December 31, 2026     4
+
+                                                  The TTEST Procedure
+                                                Variable:  reading_score
+
+                 gender      Method                N      Mean   Std Dev   Std Err   Minimum   Maximum
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 female                           17   74.0588   13.1314    3.1848   54.0000   95.0000
+                 male                             23   66.5652   13.0273    2.7164   41.0000   97.0000
+                 Diff (1-2)  Pooled                     7.4936   13.0713    4.1808                    
+                 Diff (1-2)  Satterthwaite              7.4936              4.1859                    
+
+                 gender      Method             Mean     95% CL Mean       Std Dev    95% CL Std Dev  
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 female                      74.0588   67.3073   80.8104   13.1314    9.7799   19.9851
+                 male                        66.5652   60.9318   72.1987   13.0273   10.0753   18.4383
+                 Diff (1-2)  Pooled           7.4936   -0.9700   15.9572   13.0713   10.6824   16.8459
+                 Diff (1-2)  Satterthwaite    7.4936   -1.0089   15.9961                              
+
+                                 Method         Variances        DF   t Value  Pr > |t|
+                                 -------------  ---------  --------  --------  --------
+                                 Pooled         Equal            38      1.79    0.0810
+                                 Satterthwaite  Unequal      34.477      1.79    0.0822
+
+                                                 Equality of Variances              
+
+                                    Method      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    Folded F        16        22      1.02    0.9534
+
+                                               Two sample t-test example         09:41 Thursday, December 31, 2026     5
+
+                                                  The TTEST Procedure
+                                                Variable:  writing_score
+
+                 gender      Method                N      Mean   Std Dev   Std Err   Minimum   Maximum
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 female                           17   74.8235   12.1153    2.9384   54.0000   94.0000
+                 male                             23   64.5652   14.2377    2.9688   38.0000   99.0000
+                 Diff (1-2)  Pooled                    10.2583   13.3851    4.2812                    
+                 Diff (1-2)  Satterthwaite             10.2583              4.1770                    
+
+                 gender      Method             Mean     95% CL Mean       Std Dev    95% CL Std Dev  
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 female                      74.8235   68.5944   81.0526   12.1153    9.0231   18.4386
+                 male                        64.5652   58.4084   70.7221   14.2377   11.0113   20.1513
+                 Diff (1-2)  Pooled          10.2583    1.5915   18.9251   13.3851   10.9389   17.2504
+                 Diff (1-2)  Satterthwaite   10.2583    1.7961   18.7205                              
+
+                                 Method         Variances        DF   t Value  Pr > |t|
+                                 -------------  ---------  --------  --------  --------
+                                 Pooled         Equal            38      2.40    0.0216
+                                 Satterthwaite  Unequal      37.169      2.46    0.0188
+
+                                                 Equality of Variances              
+
+                                    Method      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    Folded F        22        16      1.38    0.5132
+

@@ -1,0 +1,82 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* stands in for the PROC IMPORT of Student/StudentsPerformance.csv: 40 of its rows */
+5          data work.import;
+6            input gender $ test_preparation_course $ math_score reading_score writing_score;
+7            datalines;
+48         ;
+49         run;
+
+NOTE: The data set WORK.IMPORT has 40 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+50
+51         PROC SQL;
+52         CREATE TABLE WORK.query AS
+53         SELECT gender , test_preparation_course , math_score , reading_score , writing_score FROM WORK.IMPORT;
+NOTE: Table WORK.QUERY created, with 40 rows and 5 columns.
+54         RUN;
+55         QUIT;
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+56
+57         PROC DATASETS NOLIST NODETAILS;
+58         CONTENTS DATA=WORK.query OUT=WORK.details;
+59         RUN;
+60
+61         PROC PRINT DATA=WORK.details;
+NOTE: The data set WORK.DETAILS has 5 observations and 41 variables.
+NOTE: PROCEDURE DATASETS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+62         RUN;
+
+NOTE: There were 5 observations read from the data set WORK.DETAILS.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+63
+64         proc ttest data = work.import sides = 2 alpha = 0.05 h0 = 0;
+65            title "Two sample t-test example";
+66            class gender;
+67            var math_score;
+68            run;
+NOTE: PROCEDURE TTEST used (Total process time):
+      real time           0.13 seconds
+      cpu time            0.12 seconds
+      
+
+69
+70         proc ttest data = work.import sides = 2 alpha = 0.05 h0 = 0;
+71            title "Two sample t-test example";
+72            class gender;
+73            var reading_score;
+74            run;
+NOTE: PROCEDURE TTEST used (Total process time):
+      real time           0.11 seconds
+      cpu time            0.11 seconds
+      
+
+75
+76         proc ttest data = work.import sides = 2 alpha = 0.05 h0 = 0;
+77            title "Two sample t-test example";
+78            class gender;
+79            var writing_score;
+80            run;
+NOTE: PROCEDURE TTEST used (Total process time):
+      real time           0.12 seconds
+      cpu time            0.12 seconds
+      
+

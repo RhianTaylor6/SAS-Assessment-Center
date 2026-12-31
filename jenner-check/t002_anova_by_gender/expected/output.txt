@@ -1,0 +1,151 @@
+                                                   The Jenner System             09:41 Thursday, December 31, 2026     1
+
+                                                 The DATASETS Procedure
+
+                          Data Set Name        WORK.QUERY             Observations          40
+                          Member Type          DATA                   Variables             5
+                          Engine               PARQUET                Indexes               0
+                          Created              12/31/2026 09:41:15    Observation Length    40
+                          Last Modified        12/31/2026 09:41:15    Deleted Observations  0
+                          Protection                                  Compressed            NO
+                          Data Set Type                               Sorted                NO
+                          Label
+                          Encoding             utf-8  Unicode (UTF-8)
+
+
+                                            Engine/Host Dependent Information
+
+Data Set Page Size  8192
+Max Obs per Page    203
+Filename            /tmp/work/r_d68b37a342e74f02a64d23c74c635a58/work/cbe38454-5d17-4d0e-8367-030138a4aab2/query.parquet
+Release Created     1.5.150
+Host Created        LINUX
+Inode Number        2191457
+Access Permission   rw-r--r--
+File Size (bytes)   3587
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                      #    Variable                   Type    Len
+
+                                      1    gender                     Char      8
+                                      3    math_score                 Num       8
+                                      4    reading_score              Num       8
+                                      2    test_preparation_course    Char      8
+                                      5    writing_score              Num       8
+
+                                                   The Jenner System             09:41 Thursday, December 31, 2026     2
+
+Obs    LIBNAME    MEMNAME    MEMLABEL    TYPEMEM    NAME                       TYPE    LENGTH    VARNUM    LABEL
+
+ 1      WORK       QUERY                            gender                       2        8         1
+ 2      WORK       QUERY                            math_score                   1        8         3
+ 3      WORK       QUERY                            reading_score                1        8         4
+ 4      WORK       QUERY                            test_preparation_course      2        8         2
+ 5      WORK       QUERY                            writing_score                1        8         5
+
+Obs    FORMAT    FORMATL    FORMATD    INFORMAT    INFORML    INFORMD    JUST    NPOS    NOBS    ENGINE
+
+ 1                  0          0                      0          0         0      24      40     PARQUET
+ 2                  0          0                      0          0         1       0      40     PARQUET
+ 3                  0          0                      0          0         1       8      40     PARQUET
+ 4                  0          0                      0          0         0      32      40     PARQUET
+ 5                  0          0                      0          0         1      16      40     PARQUET
+
+Obs              CRDATE              MODATE    DELOBS    IDXUSAGE    MEMTYPE    IDXCOUNT    PROTECT    FLAGS    COMPRESS
+
+ 1     31DEC26:09:41:15    31DEC26:09:41:15       0        NONE       DATA          0         ---       ---        NO
+ 2     31DEC26:09:41:15    31DEC26:09:41:15       0        NONE       DATA          0         ---       ---        NO
+ 3     31DEC26:09:41:15    31DEC26:09:41:15       0        NONE       DATA          0         ---       ---        NO
+ 4     31DEC26:09:41:15    31DEC26:09:41:15       0        NONE       DATA          0         ---       ---        NO
+ 5     31DEC26:09:41:15    31DEC26:09:41:15       0        NONE       DATA          0         ---       ---        NO
+
+Obs    REUSE    SORTED    SORTEDBY    CHARSET    COLLATE    NODUPKEY    NODUPREC    ENCRYPT    POINTOBS    GENMAX
+
+ 1      NO         .          .                                NO          NO         NO         YES          0
+ 2      NO         .          .                                NO          NO         NO         YES          0
+ 3      NO         .          .                                NO          NO         NO         YES          0
+ 4      NO         .          .                                NO          NO         NO         YES          0
+ 5      NO         .          .                                NO          NO         NO         YES          0
+
+Obs    GENNUM    GENNEXT    TRANSCOD
+
+ 1        .         .         YES
+ 2        .         .         YES
+ 3        .         .         YES
+ 4        .         .         YES
+ 5        .         .         YES
+
+                                                   The Jenner System             09:41 Thursday, December 31, 2026     3
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information    
+
+                                            Class       Levels  Values     
+                                            --------  --------  -----------
+                                            gender           2  female male
+
+                                         Number of Observations Read        40
+                                         Number of Observations Used        40
+
+                                             Dependent Variable: math_score
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    gender                   1        138.3530        138.3530       0.62     0.4356
+                    Error                   38       8467.4220        222.8269
+                    Corrected Total         39       8605.7750
+
+                                   R-Square: 0.0161  Root MSE: 14.9274  Mean: 67.5750
+
+
+                                                   The Jenner System             09:41 Thursday, December 31, 2026     4
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information    
+
+                                            Class       Levels  Values     
+                                            --------  --------  -----------
+                                            gender           2  female male
+
+                                         Number of Observations Read        40
+                                         Number of Observations Used        40
+
+                                           Dependent Variable: reading_score
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    gender                   1        548.9066        548.9066       3.21     0.0810
+                    Error                   38       6492.5934        170.8577
+                    Corrected Total         39       7041.5000
+
+                                   R-Square: 0.0780  Root MSE: 13.0713  Mean: 69.7500
+
+
+                                                   The Jenner System             09:41 Thursday, December 31, 2026     5
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information    
+
+                                            Class       Levels  Values     
+                                            --------  --------  -----------
+                                            gender           2  female male
+
+                                         Number of Observations Read        40
+                                         Number of Observations Used        40
+
+                                           Dependent Variable: writing_score
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    gender                   1       1028.6522       1028.6522       5.74     0.0216
+                    Error                   38       6808.1228        179.1611
+                    Corrected Total         39       7836.7750
+
+                                   R-Square: 0.1313  Root MSE: 13.3851  Mean: 68.9250
+
+

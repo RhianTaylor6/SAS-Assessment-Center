@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_paired_ttest",
+  "source_file": "Student/pairedTTest.sas",
+  "source_blob_sha": "83e56affa12448c972388ec90f088cd52d3cd919",
+  "source_commit": "2352a2e29b8a7187df6157a6ef6a29cd55b579ef",
+  "notes": "Script copied unmodified; autoexec builds WORK.IMPORT from 40 rows sampled from Student/StudentsPerformance.csv (stands in for the PROC IMPORT in the .ctl)."
+}

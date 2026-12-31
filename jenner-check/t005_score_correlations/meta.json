@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_score_correlations",
+  "source_file": "Student/scoreCorrelations.sas",
+  "source_blob_sha": "d96844765b20fac707b266afe8b7621bb42cfaf0",
+  "source_commit": "2352a2e29b8a7187df6157a6ef6a29cd55b579ef",
+  "notes": "Script copied unmodified; autoexec builds WORK.IMPORT from 40 rows sampled from Student/StudentsPerformance.csv (stands in for the PROC IMPORT in the .ctl)."
+}
