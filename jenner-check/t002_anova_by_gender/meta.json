@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_anova_by_gender",
+  "source_file": "Student/anovaByGender.sas",
+  "source_blob_sha": "7638d482b74b09542b9255a21f25c4144837cf82",
+  "source_commit": "2352a2e29b8a7187df6157a6ef6a29cd55b579ef",
+  "notes": "Script copied unmodified; autoexec builds WORK.IMPORT from 40 rows sampled from Student/StudentsPerformance.csv (stands in for the PROC IMPORT in the .ctl)."
+}

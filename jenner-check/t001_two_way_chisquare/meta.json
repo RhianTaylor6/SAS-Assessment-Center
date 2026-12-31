@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_two_way_chisquare",
+  "source_file": "Student/2WayChiSquare.sas",
+  "source_blob_sha": "3d45b93c24f18a3cc8bb74b56b83145affc87569",
+  "source_commit": "2352a2e29b8a7187df6157a6ef6a29cd55b579ef",
+  "notes": "Script copied unmodified; autoexec builds WORK.IMPORT from 40 rows sampled from Student/StudentsPerformance.csv (stands in for the PROC IMPORT in the .ctl)."
+}

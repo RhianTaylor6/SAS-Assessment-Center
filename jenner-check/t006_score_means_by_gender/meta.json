@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_score_means_by_gender",
+  "source_file": "Student/scoreMeansByGender.sas",
+  "source_blob_sha": "873208dde2b310db436fecc1c4c465f0ce1dd531",
+  "source_commit": "2352a2e29b8a7187df6157a6ef6a29cd55b579ef",
+  "notes": "Script copied unmodified; autoexec builds WORK.IMPORT from 40 rows sampled from Student/StudentsPerformance.csv (stands in for the PROC IMPORT in the .ctl)."
+}
